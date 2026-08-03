@@ -1,0 +1,6 @@
+# Ignore local secrets file
+secrets.h
+
+# Ignore build artifacts
+build/
+.vscode/
